@@ -24,16 +24,16 @@ export function procesarCompra(opc, payasos, carrito, totalCompra){
         }
         
         if (!yaExiste) {
-            alert(`¡Has agregado ${payasos[opc-1].nombre} al carrito por $${payasos[opc-1].precio}!`);
+            alert(`¡Has agregado a ${payasos[opc-1].nombre} al carrito!`);
             agregarAlCarrito(opc, payasos, carrito);
         } else{
-            alert (`El payaso ya esta en el carrito!, Elije otro!`)
-        } 
+            alert (`El payaso ya está en el carrito!, Elige otro!`)
+        }
 
         return;
     }
     
-    alert("Por favor, ingrese una opción válida (0-6)");
+    alert("No es una opción válida, intenta de nuevo.");
 }
 
 // Función para agregar el payaso al Array del Carrito (Inicialmente Vacio)
